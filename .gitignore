@@ -1,0 +1,6 @@
+.DS_Store
+.build/
+grabaciones/
+Light Capture.app/
+dist/
+*.log
